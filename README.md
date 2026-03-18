@@ -69,3 +69,8 @@ Through Pennywise, I gained hands-on experience with:
 - implementing authentication flows
 - building interactive product features for real users
 - designing persistent database structures for chatbot systems
+
+## Evidence of Contribution
+- Original repository: https://github.com/avnig05/pennywise
+- My commits / pull requests: https://github.com/avnig05/pennywise/commits/main/?author=alxxsooro
+- Live project: https://pennywise-gilt.vercel.app/
