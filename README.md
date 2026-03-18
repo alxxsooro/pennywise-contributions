@@ -9,6 +9,8 @@ This repository summarizes my technical contributions to the project across back
 Pennywise was developed as a collaborative project.  
 Original repository: https://github.com/avnig05/pennywise
 
+![Quiz Feature](images/landing_page.png)
+
 ## My Contributions
 
 ### 1) Initial project setup and full-stack integration
